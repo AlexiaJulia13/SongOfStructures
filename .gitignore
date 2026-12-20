@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IntelliJ IDEA
+**/.idea/
+*.iws
+
+# Compiled Java output
+**/out/
+*.class
+
+# Large datasets (excluded to keep repository lightweight and under GitHub's 100 MB limit)
+*XL.paed
+*XXL.paed
+treeExtra.paed
